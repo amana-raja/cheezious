@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+/* navbar  */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 10px;
+}
+.n-right {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.n-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.list {
+  font-size: 1.5rem;
+}
+.cart,
+.login {
+  background-color: #f1c11d;
+  padding: 10px;
+  border-radius: 5px;
+}
+.cart button,
+.login button {
+  background-color: #f1c11d;
+  border: none;
+  font-weight: bold;
+}
+.cart :hover,
+.login :hover {
+  background-color: gray;
+  color: white;
+}
+
+/* explore menu section  */
+.explore {
+  height: 80vh;
+  margin: auto;
+  padding: 2rem;
+}
+.e-top {
+  /* height: 20%; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.heading,
+.link {
+  width: 20%;
+  height: 50%;
+}
+.e-bottom {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  width: 80%;
+  margin: 2rem auto;
+  position: relative;
+}
+.e-card {
+  border: 1px solid #f1c11d;
+  border-radius: 2px;
+  overflow: hidden;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* icons-chevron  */
+.icons-explore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  height: 30px;
+  background: white;
+  color: #f1c11d;
+  border-radius: 4px;
+  position: absolute;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.bi-chevron-right {
+  right: -15px;
+}
+.bi-chevron-left {
+  left: -15px;
+}
+.icons-explore:hover {
+  background: orangered;
+  color: white;
+  cursor: pointer;
+}
+
+/* third-potion   */
+.third {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  gap: 1rem;
+}
+.t-card {
+  text-align: center;
+}
+/* mobile-image  */
+.mobile-image {
+  background-image: url("https://cheezious.com/_next/static/media/mobileapp.8251a7bd.svg");
+  height: 90vh;
+  width: 90%;
+  background-repeat: no-repeat;
+  margin: 3rem auto;
+  background-size: 100% 100%;
+  position: relative;
+}
+.content {
+  position: absolute;
+  right: 10%;
+  top: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* blogs  */
+.b-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blog {
+  padding: 2rem;
+  width: 70%;
+  margin: auto;
+}
+.b-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.learn-more {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.my-chevron {
+  font-size: 0.7rem;
+  background-color: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 15px;
+  height: 15px;
+}
+.overlay {
+  position: absolute;
+  bottom: 0%;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+}
+.b-card {
+  position: relative;
+}
+/* special and offers potion  */
+.container {
+  margin-top: 5%;
+  background-image: url(https://cheezious.com/_next/static/media/offer.1a1809b0.svg);
+  height: 80vh;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+}
+.form {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.form h2 {
+  color: orangered;
+  font-size: 2.7rem;
+  font-weight: bold;
+}
+.form p {
+  font-size: 1.8rem;
+}
+.form input {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.subscribe {
+  padding: 0.8rem;
+  font-weight: bold;
+  background: linear-gradient(to right, yellow, orange);
+  border: none;
+  border-radius: 7px;
+  margin-top: 1rem;
+}
